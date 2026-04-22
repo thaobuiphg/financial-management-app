@@ -1,47 +1,62 @@
-# 💰 Ứng dụng Quản Lý Tài Chính Cá Nhân – Phương Pháp 6 Hũ
+# 💰 Financial Management App – 6 Jars Method
 
-## 📌 Giới thiệu
-**Financial Management App – 6 Jars Method** là ứng dụng hỗ trợ quản lý tài chính cá nhân, giúp người dùng theo dõi thu nhập, chi tiêu và phân bổ ngân sách dựa trên nguyên tắc **6 hũ tài chính**.
-
-Ứng dụng giúp người dùng kiểm soát dòng tiền, xây dựng thói quen tiết kiệm và hướng tới tự do tài chính.
+![GitHub repo size](https://img.shields.io/github/repo-size/thaobuiphg/financial-management-app)
+![GitHub stars](https://img.shields.io/github/stars/thaobuiphg/financial-management-app?style=social)
+![GitHub forks](https://img.shields.io/github/forks/thaobuiphg/financial-management-app?style=social)
+![Platform](https://img.shields.io/badge/platform-Android-green)
+![Backend](https://img.shields.io/badge/backend-SpringBoot-brightgreen)
+![Database](https://img.shields.io/badge/database-MySQL-orange)
 
 ---
 
-## 🎯 Mục tiêu
-- Quản lý thu nhập và chi tiêu hàng ngày  
-- Phân bổ tài chính theo phương pháp 6 hũ  
-- Theo dõi và kiểm soát dòng tiền  
-- Hỗ trợ lập kế hoạch tài chính cá nhân  
+## 📌 Giới thiệu
+**Financial Management App – 6 Jars Method** là ứng dụng Android giúp người dùng quản lý tài chính cá nhân bằng phương pháp **6 hũ**.
+
+Ứng dụng cho phép:
+- Theo dõi thu nhập và chi tiêu
+- Phân bổ tài chính thông minh
+- Kiểm soát dòng tiền hiệu quả
+
+---
+
+## 🎯 Tính năng chính
+
+### 📱 Mobile App (Android)
+- Đăng ký / đăng nhập
+- Thêm / sửa / xoá giao dịch
+- Phân loại theo 6 hũ tài chính
+- Xem lịch sử chi tiêu
+- Thống kê cơ bản
+
+### 🌐 Backend API (Spring Boot)
+- Xây dựng RESTful API
+- Xử lý logic nghiệp vụ tài chính
+- Xác thực người dùng
+
+### 🗄️ Database (MySQL)
+- Lưu trữ người dùng, giao dịch, danh mục
+- Quan hệ dữ liệu rõ ràng
 
 ---
 
 ## 🧠 Phương pháp 6 Hũ
-Ứng dụng áp dụng quy tắc quản lý tài chính gồm 6 nhóm:
 
-- **Nhu cầu thiết yếu (55%)**: Chi phí sinh hoạt  
-- **Tiết kiệm (10%)**: Dự phòng tài chính  
-- **Giáo dục (10%)**: Học tập, phát triển bản thân  
-- **Hưởng thụ (10%)**: Giải trí, du lịch  
-- **Tự do tài chính (10%)**: Đầu tư  
-- **Cho đi (5%)**: Từ thiện  
-
----
-
-## ⚙️ Chức năng chính
-- Thêm / sửa / xoá khoản thu chi  
-- Phân loại giao dịch theo từng hũ  
-- Theo dõi lịch sử giao dịch  
-- Thống kê và báo cáo chi tiêu  
-- Tìm kiếm và lọc dữ liệu  
-- Quản lý thông tin người dùng  
+| Hũ | Tên | Tỷ lệ | Mục đích |
+|----|-----|------|---------|
+| 1 | Necessities | 55% | Chi tiêu thiết yếu |
+| 2 | Savings | 10% | Tiết kiệm |
+| 3 | Education | 10% | Học tập |
+| 4 | Play | 10% | Giải trí |
+| 5 | Financial Freedom | 10% | Đầu tư |
+| 6 | Give | 5% | Cho đi |
 
 ---
 
-## 🧱 Công nghệ sử dụng
-- **Frontend:** HTML, CSS, JavaScript  
-- **Backend:** Node.js  
-- **Database:** SQL Server  
+## 🛠️ Công nghệ sử dụng
 
----
-
-## 📂 Cấu trúc dự án
+| Layer | Technology |
+|------|-----------|
+| Mobile | Android (Java, XML) |
+| Backend | Spring Boot (Java) |
+| API | RESTful API |
+| Database | MySQL |
