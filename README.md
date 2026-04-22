@@ -79,14 +79,6 @@ MySQL Database
 
 ---
 
-## Thành viên nhóm
-- Thành viên 1 – Backend  
-- Thành viên 2 – UI/UX  
-- **Bùi Phương Thảo – Frontend Android**  
-- Thành viên 4 – Database  
-
----
-
 ## Đóng góp cá nhân (Bùi Phương Thảo)
 - Phát triển giao diện Android bằng XML  
 - Xây dựng các chức năng:
@@ -114,4 +106,4 @@ MySQL Database
 
 ## Ghi chú
 Dự án được thực hiện trong học phần:  
-**Phát triển ứng dụng di động / Đồ án chuyên ngành (2025)**
+**Đồ án chuyên ngành (2026)**
